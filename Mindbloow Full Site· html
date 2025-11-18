@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>MindBloow: Stories, Support, & Mental Clarity</title>
+<style>
+/* ==== GLOBAL STYLES ==== */
+* {margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif;}
+body {background: #f8f9fb; color: #333; line-height: 1.6;}
+:root {
+  --blue: #b7dfff;
+  --pink: #f6c0ff;
+  --purple: #d7b3ff;
+  --grad: linear-gradient(135deg, #b7dfff, #f6c0ff);
+}
+header {background: var(--grad); padding: 30px; text-align: center; border-bottom-left-radius: 40px; border-bottom-right-radius: 40px;}
+nav {background: white; padding: 15px; box-shadow: 0 2px 10px rgba(0,0,0,0.05);}
+nav ul {display: flex; justify-content: center; gap: 20px; list-style: none;}
+nav ul li a {text-decoration: none; padding: 8px 15px; background: white; border-radius: 20px; transition: .3s;}
+nav ul li a:hover {background: var(--blue);} 
+section {padding: 40px 20px; max-width: 1000px; margin: auto;}
+h2 {margin-bottom: 15px;}
+/* Hero */
+.hero {text-align: center; padding: 60px 20px; background: var(--grad); border-radius: 25px;}
+.hero h1 {font-size: 2.2rem; margin-bottom: 10px;}
+.hero .btn-group button {padding: 10px 20px; margin: 10px; border: none; border-radius: 20px; background: white; cursor: pointer;}
+.hero .btn-group button:hover {background: var(--purple);} 
+/* Cards */
+.cards {display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 20px; margin-top: 30px;}
+.card {background: white; padding: 20px; border-radius: 20px; box-shadow: 0 4px 10px rgba(0,0,0,0.05); transition: .3s;}
+.card:hover {transform: scale(1.03);} 
+/* AI Chat */
+.chat-box {background: white; padding: 20px; border-radius: 20px; box-shadow: 0 2px 10px rgba(0,0,0,0.05);} 
+.chat-log {height: 300px; overflow-y: auto; padding: 10px; border: 1px solid #ddd; border-radius: 10px; margin-bottom: 15px;} 
+.user-msg, .ai-msg {padding: 10px 15px; border-radius: 15px; margin: 10px 0; max-width: 70%;} 
+.user-msg {background: var(--blue); margin-left: auto;} 
+.ai-msg {background: var(--pink);} 
+.chat-input {display: flex; gap: 10px;} 
+.chat-input input {flex: 1; padding: 10px; border-radius: 10px; border: 1px solid #aaa;} 
+.chat-input button {padding: 10px 20px; border: none; border-radius: 10px; background: var(--purple); color: white; cursor: pointer;} 
+footer {text-align: center; padding: 20px; margin-top: 40px; background: var(--grad);} 
+</style>
+</head>
+<body>
+<header>
+  <h1>MindBloow</h1>
+  <p>Stories, Support, & Mental Clarity</p>
+</header>
+<nav>
+  <ul>
+    <li><a href="#home">Beranda</a></li>
+    <li><a href="#edukasi">Edukasi</a></li>
+    <li><a href="#tanda">Tanda-tanda</a></li>
+    <li><a href="#atasi">Cara Mengatasi</a></li>
+    <li><a href="#tes">Tes Mental</a></li>
+    <li><a href="#chat">Konsultasi</a></li>
+  </ul>
+</nav>
+
+<section id="home">
+  <div class="hero">
+    <h1>Jaga Kesehatan Mentalmu, Mulai dari Sini.</h1>
+    <p>Kenali gejala, pahami kondisi, dan dapatkan dukungan personal.</p>
+    <div class="btn-group">
+      <button onclick="scrollToTes()">Mulai Tes Mental</button>
+      <button onclick="scrollToEdukasi()">Pelajari Lebih Lanjut</button>
+    </div>
+  </div>
+
+  <div class="cards">
+    <div class="card">🧠 <h3>Kecemasan</h3><p>Pelajari ciri dan cara mengatasi.</p></div>
+    <div class="card">😔 <h3>Depresi</h3><p>Kenali gejala umum.</p></div>
+    <div class="card">🔥 <h3>Burnout</h3><p>Akibat terlalu terbebani.</p></div>
+    <div class="card">😨 <h3>Overthinking</h3><p>Cara menenangkan pikiran.</p></div>
+  </div>
+</section>
+
+<section id="edukasi">
+  <h2>Artikel Edukasi</h2>
+  <div class="cards">
+    <div class="card"><h3>Apa itu Kesehatan Mental?</h3><p>Penjelasan singkat tentang mental wellness.</p></div>
+    <div class="card"><h3>Penyebab Stres Remaja</h3><p>Faktor sosial & tekanan akademik.</p></div>
+    <div class="card"><h3>Cara Mengelola Emosi</h3><p>Teknik regulasi emosi modern.</p></div>
+  </div>
+</section>
+
+<section id="tanda">
+  <h2>Tanda-Tanda Gangguan Mental</h2>
+  <div class="cards">
+    <div class="card"><h3>Tanda Cemas</h3><ul><li>Gelisah</li><li>Takut berlebih</li><li>Sulit tidur</li></ul></div>
+    <div class="card"><h3>Tanda Depresi</h3><ul><li>Hilang minat</li><li>Merasa kosong</li><li>Mudah lelah</li></ul></div>
+    <div class="card"><h3>Tanda Stres</h3><ul><li>Kepala tegang</li><li>Mudah marah</li><li>Sulit fokus</li></ul></div>
+  </div>
+</section>
+
+<section id="atasi">
+  <h2>Cara Mengatasi</h2>
+  <div class="cards">
+    <div class="card">🌬 <h3>Pernapasan</h3></div>
+    <div class="card">📝 <h3>Journaling</h3></div>
+    <div class="card">🏃 <h3>Olahraga</h3></div>
+    <div class="card">📵 <h3>Kurangi Screentime</h3></div>
+    <div class="card">☀ <h3>Berjemur</h3></div>
+    <div class="card">🗣 <h3>Bercerita</h3></div>
+  </div>
+</section>
+
+<section id="tes">
+  <h2>Tes Mental Sederhana</h2>
+  <p>(Fitur menyusul di versi lanjutan)</p>
+</section>
+
+<section id="chat">
+  <h2>Konsultasi AI</h2>
+  <div class="chat-box">
+    <div class="chat-log" id="chatLog"></div>
+    <div class="chat-input">
+      <input type="text" id="userInput" placeholder="Ceritakan masalahmu..." />
+      <button onclick="sendMessage()">Kirim</button>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>MindBloow © 2025 — Stories, Support, & Mental Clarity</p>
+</footer>
+
+<script>
+/* ==== SMOOTH SCROLL ==== */
+function scrollToTes(){document.getElementById('tes').scrollIntoView({behavior:'smooth'});} 
+function scrollToEdukasi(){document.getElementById('edukasi').scrollIntoView({behavior:'smooth'});} 
+
+/* ==== AI CHAT ==== */
+function sendMessage() {
+  let input = document.getElementById('userInput');
+  let text = input.value.trim();
+  if (!text) return;
+
+  addMessage(text, 'user');
+  input.value = '';
+
+  setTimeout(()=>{
+    addMessage(generateAI(text), 'ai');
+  }, 600);
+}
+
+function addMessage(msg, type){
+  let chat = document.getElementById('chatLog');
+  let div = document.createElement('div');
+  div.className = type === 'user' ? 'user-msg' : 'ai-msg';
+  div.innerText = msg;
+  chat.appendChild(div);
+  chat.scrollTop = chat.scrollHeight;
+}
+
+function generateAI(text){
+  text = text.toLowerCase();
+
+  if(text.includes('cemas') || text.includes('takut')){
+    return "Aku paham, rasa cemas itu melelahkan. Cobalah tarik napas pelan 4 detik, tahan 2 detik, lalu hembuskan perlahan. Kamu tidak sendiri, aku di sini menemanimu.";
+  }
+  if(text.includes('sedih') || text.includes('down')){
+    return "Kesedihan adalah emosi manusiawi. Istirahatlah sebentar, beri ruang untuk dirimu. Kamu berharga lebih dari yang kamu kira.";
+  }
+  if(text.includes('capek') || text.includes('lelah')){
+    return "Sepertinya kamu sedang kelelahan. Cobalah berhenti sejenak dan lakukan hal kecil yang membuatmu tenang. Kamu tidak harus kuat setiap saat.";
+  }
+
+  return "Terima kasih sudah bercerita. Aku mendengarkanmu. Apapun yang kamu rasakan itu valid, dan kamu sudah hebat bertahan sejauh ini.";
+}
+</script>
+</body>
+</html>
